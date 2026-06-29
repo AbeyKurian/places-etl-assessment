@@ -1,0 +1,14 @@
+places_etl:
+  target: dev
+
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+
+      project: <your-gcp-project-id>
+      dataset: analytics
+      location: EU
+
+      threads: 4
+      job_execution_timeout_seconds: 300

@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_chapters
+    description: Cleaned university chapters table created from the raw Ducks Unlimited API data.
+    columns:
+      - name: chapter_id
+        description: Unique chapter identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: chapter_name
+        description: Name of the university chapter.
+        tests:
+          - not_null
+
+      - name: state
+        description: US state abbreviation.
+        tests:
+          - not_null
+
+      - name: latitude
+        description: Chapter latitude.
+        tests:
+          - not_null
+
+      - name: longitude
+        description: Chapter longitude.
+        tests:
+          - not_null
